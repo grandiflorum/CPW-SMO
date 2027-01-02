@@ -1,0 +1,56 @@
+{
+  "method": "nsga",
+  "source_config": {
+    "n_outer_iters": 2,
+    "ga_population_size": 6,
+    "ga_n_generations": 2,
+    "N_r": 16,
+    "N_theta": 16,
+    "mo_population_size": 8,
+    "mo_n_generations": 3,
+    "n_ctrl_pts": 120,
+    "samples_per_segment": 6,
+    "max_disp_nm": 20.0,
+    "init_noise_nm": 4.0,
+    "working_pixel_nm": 4.0,
+    "mse_weight": 0.5,
+    "w_epe_margin": 0.1,
+    "opt_defocuses_nm": [
+      0.0,
+      30.0,
+      60.0
+    ],
+    "seed": 0,
+    "init_bias_nm": 4.0
+  },
+  "mask_config": {
+    "mo_population_size": 12,
+    "mo_n_generations": 6,
+    "n_ctrl_pts": 120,
+    "samples_per_segment": 6,
+    "max_disp_nm": 20.0,
+    "init_noise_nm": 4.0,
+    "working_pixel_nm": 4.0,
+    "mse_weight": 0.5,
+    "w_epe_margin": 0.1,
+    "opt_defocuses_nm": [
+      0.0,
+      30.0,
+      60.0
+    ],
+    "seed": 0,
+    "init_bias_nm": 4.0
+  },
+  "calibration": {
+    "steps": 300,
+    "lr": 0.15,
+    "cpw_sub": 500,
+    "anchor_w": 0.001,
+    "curv_w": 0.1,
+    "max_turn_rad": 0.45,
+    "max_turn_deg": 30.0,
+    "checkpoint": true,
+    "e40_search_nm": 200.0,
+    "exact_cpw_hinge": true
+  }
+}

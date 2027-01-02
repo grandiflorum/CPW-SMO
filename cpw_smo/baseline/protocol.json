@@ -1,0 +1,53 @@
+{
+  "bottleneck_rule": "as_drawn_cpw_init_argmin_worst_epe",
+  "canvas": "full",
+  "groups": [
+    "CHIP-1",
+    "CHIP-2",
+    "CHIP-3",
+    "CHIP-4",
+    "ICCAD-L",
+    "ICCAD-M"
+  ],
+  "hash": "db6bb3b4d71fc362f7fb08ea845ab5b0de77bed8e2291de33ed675b40a982791",
+  "init_source": "init_source.npy",
+  "metric": {
+    "K_samples": 81,
+    "corner_angle_deg": 60.0,
+    "defocuses_nm": [
+      0.0,
+      30.0,
+      60.0,
+      90.0,
+      120.0
+    ],
+    "doses": [
+      0.88,
+      0.92,
+      0.96,
+      1.0,
+      1.04,
+      1.08,
+      1.12
+    ],
+    "epe_vio_nm": 6.0,
+    "max_search_nm": 60.0,
+    "metric_corner_exclude_nm": 10.0,
+    "num_points": 500
+  },
+  "name": "final_eval_paired_v1",
+  "optics": {
+    "N_s": 65,
+    "n_kernels_socs0": 128,
+    "n_kernels_socs2": 64,
+    "n_medium": 1.414,
+    "na": 1.35,
+    "pixel_size_nm": 1.0,
+    "resist_threshold": 0.225,
+    "sigma_max": 1.0,
+    "socs_backend": "full",
+    "wavelength_nm": 193.0,
+    "working_pixel_nm": 4.0
+  },
+  "target_root": "testdata"
+}

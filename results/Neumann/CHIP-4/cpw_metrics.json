@@ -1,0 +1,2327 @@
+{
+  "epe_vio_nm": 6.0,
+  "doses": [
+    0.88,
+    0.92,
+    0.96,
+    1.0,
+    1.04,
+    1.08,
+    1.12
+  ],
+  "defocuses_nm": [
+    0.0,
+    30.0,
+    60.0,
+    90.0,
+    120.0
+  ],
+  "pass_statistic": "mean_abs_epe_nm",
+  "corner_angle_deg": 60.0,
+  "metric_corner_exclude_nm": 10.0,
+  "n_eval_points": {
+    "CHIP4-1": 470,
+    "CHIP4-2": 468,
+    "CHIP4-3": 453,
+    "CHIP4-4": 461,
+    "CHIP4-5": 457,
+    "CHIP4-6": 470,
+    "CHIP4-7": 467,
+    "CHIP4-8": 468
+  },
+  "n_corner_points_excluded": {
+    "CHIP4-1": 30,
+    "CHIP4-2": 32,
+    "CHIP4-3": 47,
+    "CHIP4-4": 39,
+    "CHIP4-5": 43,
+    "CHIP4-6": 30,
+    "CHIP4-7": 33,
+    "CHIP4-8": 32
+  },
+  "targets": {
+    "CHIP4-1": [
+      {
+        "dose": 0.88,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 2.1586170196533203,
+        "max_abs_epe_nm": 14.682565689086914,
+        "p99_abs_epe_nm": 8.718080520629883
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 3.5997941493988037,
+        "max_abs_epe_nm": 16.233877182006836,
+        "p99_abs_epe_nm": 10.141427993774414
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 11.13819408416748,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 19.58636474609375
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 58.57242965698242,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 60.0,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 1.2412233352661133,
+        "max_abs_epe_nm": 12.119630813598633,
+        "p99_abs_epe_nm": 6.881354808807373
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 1.9120779037475586,
+        "max_abs_epe_nm": 13.454924583435059,
+        "p99_abs_epe_nm": 8.195290565490723
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 8.228584289550781,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 15.170517921447754
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 57.78961181640625,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 60.0,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 1.7293415069580078,
+        "max_abs_epe_nm": 11.227886199951172,
+        "p99_abs_epe_nm": 7.547382831573486
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 1.0289117097854614,
+        "max_abs_epe_nm": 11.092063903808594,
+        "p99_abs_epe_nm": 7.3737616539001465
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 5.7027058601379395,
+        "max_abs_epe_nm": 19.422496795654297,
+        "p99_abs_epe_nm": 11.760231018066406
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 57.303871154785156,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 60.0,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 2.8866934776306152,
+        "max_abs_epe_nm": 12.52093505859375,
+        "p99_abs_epe_nm": 8.392860412597656
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 1.805708646774292,
+        "max_abs_epe_nm": 12.469181060791016,
+        "p99_abs_epe_nm": 7.6758646965026855
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 3.7256975173950195,
+        "max_abs_epe_nm": 14.259105682373047,
+        "p99_abs_epe_nm": 9.464171409606934
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 55.83344268798828,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 60.0,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 4.046778678894043,
+        "max_abs_epe_nm": 13.696582794189453,
+        "p99_abs_epe_nm": 10.09463119506836
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 2.988534927368164,
+        "max_abs_epe_nm": 13.717644691467285,
+        "p99_abs_epe_nm": 8.95169734954834
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 2.1076316833496094,
+        "max_abs_epe_nm": 13.799625396728516,
+        "p99_abs_epe_nm": 8.213653564453125
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 49.249168395996094,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.667724609375,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 5.162642478942871,
+        "max_abs_epe_nm": 14.773048400878906,
+        "p99_abs_epe_nm": 11.719219207763672
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 4.16607141494751,
+        "max_abs_epe_nm": 14.859562873840332,
+        "p99_abs_epe_nm": 10.650036811828613
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 1.3091850280761719,
+        "max_abs_epe_nm": 15.192398071289062,
+        "p99_abs_epe_nm": 8.124786376953125
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 34.68765640258789,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.382102966308594,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 6.209475517272949,
+        "max_abs_epe_nm": 15.763582229614258,
+        "p99_abs_epe_nm": 13.187126159667969
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 5.2838897705078125,
+        "max_abs_epe_nm": 15.907591819763184,
+        "p99_abs_epe_nm": 12.269003868103027
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 1.6804429292678833,
+        "max_abs_epe_nm": 16.463470458984375,
+        "p99_abs_epe_nm": 9.66413402557373
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 21.178285598754883,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 58.9110107421875,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      }
+    ],
+    "CHIP4-2": [
+      {
+        "dose": 0.88,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 2.162125825881958,
+        "max_abs_epe_nm": 9.198944091796875,
+        "p99_abs_epe_nm": 8.328335762023926
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 3.699268341064453,
+        "max_abs_epe_nm": 10.381135940551758,
+        "p99_abs_epe_nm": 9.633525848388672
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 11.731562614440918,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 22.29123306274414
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 59.38624572753906,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 60.000003814697266,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 1.1248098611831665,
+        "max_abs_epe_nm": 7.578413963317871,
+        "p99_abs_epe_nm": 6.696242332458496
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 1.9321831464767456,
+        "max_abs_epe_nm": 8.636639595031738,
+        "p99_abs_epe_nm": 7.854097843170166
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 8.520280838012695,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 16.66298484802246
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 58.75254821777344,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 60.000003814697266,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 1.502221703529358,
+        "max_abs_epe_nm": 6.076477527618408,
+        "p99_abs_epe_nm": 5.370802402496338
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 0.9169437289237976,
+        "max_abs_epe_nm": 7.026005744934082,
+        "p99_abs_epe_nm": 6.205011367797852
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 5.9974822998046875,
+        "max_abs_epe_nm": 15.939194679260254,
+        "p99_abs_epe_nm": 12.953947067260742
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 58.20293426513672,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 60.000003814697266,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 2.660612106323242,
+        "max_abs_epe_nm": 6.653999328613281,
+        "p99_abs_epe_nm": 5.868807792663574
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 1.5684529542922974,
+        "max_abs_epe_nm": 5.573389053344727,
+        "p99_abs_epe_nm": 4.793896675109863
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 3.9202136993408203,
+        "max_abs_epe_nm": 11.556519508361816,
+        "p99_abs_epe_nm": 9.746112823486328
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 57.79096984863281,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 60.000003814697266,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 3.8387813568115234,
+        "max_abs_epe_nm": 7.809927463531494,
+        "p99_abs_epe_nm": 7.063443183898926
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 2.7406392097473145,
+        "max_abs_epe_nm": 6.082420349121094,
+        "p99_abs_epe_nm": 5.762073040008545
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 2.188519239425659,
+        "max_abs_epe_nm": 9.884835243225098,
+        "p99_abs_epe_nm": 7.475485324859619
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 56.125450134277344,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.69096755981445,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 4.945596694946289,
+        "max_abs_epe_nm": 9.181944847106934,
+        "p99_abs_epe_nm": 8.384634971618652
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 3.9204752445220947,
+        "max_abs_epe_nm": 7.564686298370361,
+        "p99_abs_epe_nm": 6.927209854125977
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 1.275474190711975,
+        "max_abs_epe_nm": 8.333036422729492,
+        "p99_abs_epe_nm": 5.708138942718506
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 37.63692092895508,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.302181243896484,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 5.971434116363525,
+        "max_abs_epe_nm": 10.51380729675293,
+        "p99_abs_epe_nm": 9.428006172180176
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 5.019843101501465,
+        "max_abs_epe_nm": 8.997614860534668,
+        "p99_abs_epe_nm": 8.050861358642578
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 1.4089034795761108,
+        "max_abs_epe_nm": 6.882136344909668,
+        "p99_abs_epe_nm": 4.277604579925537
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 22.330415725708008,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 58.75453186035156,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      }
+    ],
+    "CHIP4-3": [
+      {
+        "dose": 0.88,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 2.619307041168213,
+        "max_abs_epe_nm": 13.30431842803955,
+        "p99_abs_epe_nm": 10.204784393310547
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 3.7060155868530273,
+        "max_abs_epe_nm": 14.662678718566895,
+        "p99_abs_epe_nm": 11.565591812133789
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 10.814403533935547,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 24.056716918945312
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 56.763641357421875,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 60.0,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 1.8857529163360596,
+        "max_abs_epe_nm": 11.09482479095459,
+        "p99_abs_epe_nm": 7.919425964355469
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 2.2026333808898926,
+        "max_abs_epe_nm": 12.242952346801758,
+        "p99_abs_epe_nm": 8.607949256896973
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 7.476227283477783,
+        "max_abs_epe_nm": 19.686853408813477,
+        "p99_abs_epe_nm": 16.447582244873047
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 54.48283004760742,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.98780822753906,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 2.227221965789795,
+        "max_abs_epe_nm": 9.127205848693848,
+        "p99_abs_epe_nm": 7.006545543670654
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 1.6564100980758667,
+        "max_abs_epe_nm": 10.112366676330566,
+        "p99_abs_epe_nm": 6.495190620422363
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 5.037118911743164,
+        "max_abs_epe_nm": 15.691876411437988,
+        "p99_abs_epe_nm": 11.91612434387207
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 51.615196228027344,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.719905853271484,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 3.180471181869507,
+        "max_abs_epe_nm": 9.551532745361328,
+        "p99_abs_epe_nm": 7.941506862640381
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 2.283900022506714,
+        "max_abs_epe_nm": 8.2026948928833,
+        "p99_abs_epe_nm": 6.678648948669434
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 3.0362374782562256,
+        "max_abs_epe_nm": 12.428345680236816,
+        "p99_abs_epe_nm": 9.378252029418945
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 47.251277923583984,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.695960998535156,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 4.236337184906006,
+        "max_abs_epe_nm": 10.981794357299805,
+        "p99_abs_epe_nm": 9.17045783996582
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 3.3344099521636963,
+        "max_abs_epe_nm": 9.390851020812988,
+        "p99_abs_epe_nm": 7.7926459312438965
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 1.780515193939209,
+        "max_abs_epe_nm": 9.707781791687012,
+        "p99_abs_epe_nm": 7.555071830749512
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 39.58272171020508,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.16120529174805,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 5.3087687492370605,
+        "max_abs_epe_nm": 12.305240631103516,
+        "p99_abs_epe_nm": 10.415019989013672
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 4.436511516571045,
+        "max_abs_epe_nm": 10.81148624420166,
+        "p99_abs_epe_nm": 8.972914695739746
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 1.612167477607727,
+        "max_abs_epe_nm": 7.385889053344727,
+        "p99_abs_epe_nm": 6.102366924285889
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 28.262418746948242,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 58.90499496459961,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 6.357596397399902,
+        "max_abs_epe_nm": 13.535415649414062,
+        "p99_abs_epe_nm": 11.639152526855469
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 5.535381317138672,
+        "max_abs_epe_nm": 12.129048347473145,
+        "p99_abs_epe_nm": 10.310525894165039
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 2.4231271743774414,
+        "max_abs_epe_nm": 7.50094747543335,
+        "p99_abs_epe_nm": 5.716555118560791
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 19.0805606842041,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 57.85338592529297,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      }
+    ],
+    "CHIP4-4": [
+      {
+        "dose": 0.88,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 1.754895806312561,
+        "max_abs_epe_nm": 10.639275550842285,
+        "p99_abs_epe_nm": 7.663496017456055
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 2.498631000518799,
+        "max_abs_epe_nm": 12.740235328674316,
+        "p99_abs_epe_nm": 9.86992073059082
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 10.250752449035645,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 24.557056427001953
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 58.9718017578125,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 60.0,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 2.1582236289978027,
+        "max_abs_epe_nm": 7.919378280639648,
+        "p99_abs_epe_nm": 6.798741340637207
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 1.6767432689666748,
+        "max_abs_epe_nm": 9.71082878112793,
+        "p99_abs_epe_nm": 7.280431270599365
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 6.790991306304932,
+        "max_abs_epe_nm": 24.850780487060547,
+        "p99_abs_epe_nm": 17.524477005004883
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 57.96038055419922,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 60.0,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 3.1050853729248047,
+        "max_abs_epe_nm": 9.100810050964355,
+        "p99_abs_epe_nm": 7.404796600341797
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 2.2061855792999268,
+        "max_abs_epe_nm": 7.106383800506592,
+        "p99_abs_epe_nm": 6.668323516845703
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 4.206569194793701,
+        "max_abs_epe_nm": 16.72989845275879,
+        "p99_abs_epe_nm": 12.014090538024902
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 56.71931838989258,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 60.0,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 4.342458248138428,
+        "max_abs_epe_nm": 11.25554370880127,
+        "p99_abs_epe_nm": 9.1181001663208
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 3.284064769744873,
+        "max_abs_epe_nm": 9.076766967773438,
+        "p99_abs_epe_nm": 7.563423156738281
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 2.2841956615448,
+        "max_abs_epe_nm": 12.864733695983887,
+        "p99_abs_epe_nm": 9.35785961151123
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 53.720977783203125,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 60.0,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 5.594734191894531,
+        "max_abs_epe_nm": 13.291167259216309,
+        "p99_abs_epe_nm": 10.596930503845215
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 4.580946922302246,
+        "max_abs_epe_nm": 11.22239875793457,
+        "p99_abs_epe_nm": 9.032382011413574
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 1.70701003074646,
+        "max_abs_epe_nm": 9.968679428100586,
+        "p99_abs_epe_nm": 6.895806789398193
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 47.94021987915039,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.90208053588867,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 6.788999080657959,
+        "max_abs_epe_nm": 15.23941421508789,
+        "p99_abs_epe_nm": 11.789130210876465
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 5.838991165161133,
+        "max_abs_epe_nm": 13.256924629211426,
+        "p99_abs_epe_nm": 10.352919578552246
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 2.4853272438049316,
+        "max_abs_epe_nm": 7.650740623474121,
+        "p99_abs_epe_nm": 6.356903553009033
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 34.423545837402344,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.81212615966797,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 7.909244060516357,
+        "max_abs_epe_nm": 17.12965202331543,
+        "p99_abs_epe_nm": 12.990004539489746
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 7.033259868621826,
+        "max_abs_epe_nm": 15.21044635772705,
+        "p99_abs_epe_nm": 11.662700653076172
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 3.614213705062866,
+        "max_abs_epe_nm": 9.592330932617188,
+        "p99_abs_epe_nm": 7.698988437652588
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 24.993797302246094,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.82296371459961,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      }
+    ],
+    "CHIP4-5": [
+      {
+        "dose": 0.88,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 2.4375901222229004,
+        "max_abs_epe_nm": 15.482539176940918,
+        "p99_abs_epe_nm": 7.9313859939575195
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 3.371588945388794,
+        "max_abs_epe_nm": 16.55453109741211,
+        "p99_abs_epe_nm": 9.447710037231445
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 10.072258949279785,
+        "max_abs_epe_nm": 23.52848243713379,
+        "p99_abs_epe_nm": 20.36679458618164
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 55.46253204345703,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.834930419921875,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 1.9310438632965088,
+        "max_abs_epe_nm": 13.389071464538574,
+        "p99_abs_epe_nm": 6.672684669494629
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 2.087277412414551,
+        "max_abs_epe_nm": 14.271018028259277,
+        "p99_abs_epe_nm": 7.168120861053467
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 7.0660834312438965,
+        "max_abs_epe_nm": 18.019962310791016,
+        "p99_abs_epe_nm": 14.452465057373047
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 53.52252197265625,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.691402435302734,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 2.367570400238037,
+        "max_abs_epe_nm": 11.548689842224121,
+        "p99_abs_epe_nm": 7.96043586730957
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 1.7296476364135742,
+        "max_abs_epe_nm": 12.2701997756958,
+        "p99_abs_epe_nm": 6.2759222984313965
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 4.685493469238281,
+        "max_abs_epe_nm": 15.292612075805664,
+        "p99_abs_epe_nm": 10.573641777038574
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 50.51679229736328,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.187767028808594,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 3.346132516860962,
+        "max_abs_epe_nm": 9.90173053741455,
+        "p99_abs_epe_nm": 9.109686851501465
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 2.4394681453704834,
+        "max_abs_epe_nm": 10.491758346557617,
+        "p99_abs_epe_nm": 7.585450649261475
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 2.8729679584503174,
+        "max_abs_epe_nm": 12.939887046813965,
+        "p99_abs_epe_nm": 7.80958890914917
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 46.74189758300781,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 58.548763275146484,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 4.451138973236084,
+        "max_abs_epe_nm": 11.13205337524414,
+        "p99_abs_epe_nm": 10.06980037689209
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 3.5576012134552,
+        "max_abs_epe_nm": 9.51296329498291,
+        "p99_abs_epe_nm": 8.768463134765625
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 1.984085202217102,
+        "max_abs_epe_nm": 10.856990814208984,
+        "p99_abs_epe_nm": 6.745425701141357
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 40.18258285522461,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 57.68525695800781,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 5.56826639175415,
+        "max_abs_epe_nm": 12.43441104888916,
+        "p99_abs_epe_nm": 11.077836036682129
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 4.726833343505859,
+        "max_abs_epe_nm": 10.882049560546875,
+        "p99_abs_epe_nm": 9.766532897949219
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 2.090744972229004,
+        "max_abs_epe_nm": 9.383980751037598,
+        "p99_abs_epe_nm": 7.368370532989502
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 32.028221130371094,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 56.42635726928711,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 6.6429338455200195,
+        "max_abs_epe_nm": 13.645646095275879,
+        "p99_abs_epe_nm": 12.048487663269043
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 5.865607261657715,
+        "max_abs_epe_nm": 12.194217681884766,
+        "p99_abs_epe_nm": 11.136524200439453
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 2.8816781044006348,
+        "max_abs_epe_nm": 11.795291900634766,
+        "p99_abs_epe_nm": 8.3916597366333
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 19.810457229614258,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 54.3876953125,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      }
+    ],
+    "CHIP4-6": [
+      {
+        "dose": 0.88,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 1.7742815017700195,
+        "max_abs_epe_nm": 12.29349136352539,
+        "p99_abs_epe_nm": 7.99682092666626
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 2.9757792949676514,
+        "max_abs_epe_nm": 13.20650863647461,
+        "p99_abs_epe_nm": 9.8336820602417
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 10.777347564697266,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 19.739238739013672
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 59.139312744140625,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.81132507324219,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 1.4754292964935303,
+        "max_abs_epe_nm": 10.355770111083984,
+        "p99_abs_epe_nm": 6.366744518280029
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 1.476927399635315,
+        "max_abs_epe_nm": 11.105392456054688,
+        "p99_abs_epe_nm": 6.831315040588379
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 7.635290145874023,
+        "max_abs_epe_nm": 21.757583618164062,
+        "p99_abs_epe_nm": 14.422487258911133
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 57.85614013671875,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.769779205322266,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 2.244598627090454,
+        "max_abs_epe_nm": 8.6266508102417,
+        "p99_abs_epe_nm": 6.135179042816162
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 1.2344613075256348,
+        "max_abs_epe_nm": 9.237115859985352,
+        "p99_abs_epe_nm": 5.9307050704956055
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 5.2271318435668945,
+        "max_abs_epe_nm": 15.02160930633545,
+        "p99_abs_epe_nm": 11.424846649169922
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 56.949066162109375,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.67253875732422,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 3.3797550201416016,
+        "max_abs_epe_nm": 9.338203430175781,
+        "p99_abs_epe_nm": 7.576410293579102
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 2.272420883178711,
+        "max_abs_epe_nm": 9.396920204162598,
+        "p99_abs_epe_nm": 5.859557151794434
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 3.2566111087799072,
+        "max_abs_epe_nm": 11.478515625,
+        "p99_abs_epe_nm": 9.488058090209961
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 55.02598571777344,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.47389602661133,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 4.531369686126709,
+        "max_abs_epe_nm": 10.551451683044434,
+        "p99_abs_epe_nm": 9.090500831604004
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 3.4712297916412354,
+        "max_abs_epe_nm": 10.699665069580078,
+        "p99_abs_epe_nm": 7.467891693115234
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 1.9916881322860718,
+        "max_abs_epe_nm": 11.31277847290039,
+        "p99_abs_epe_nm": 7.365640640258789
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 51.23601531982422,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.27531433105469,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 5.645092010498047,
+        "max_abs_epe_nm": 11.660017967224121,
+        "p99_abs_epe_nm": 10.418027877807617
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 4.657372951507568,
+        "max_abs_epe_nm": 11.890003204345703,
+        "p99_abs_epe_nm": 8.817741394042969
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 1.7514524459838867,
+        "max_abs_epe_nm": 12.821264266967773,
+        "p99_abs_epe_nm": 6.492765426635742
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 38.712467193603516,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 58.569454193115234,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 6.687387466430664,
+        "max_abs_epe_nm": 12.680493354797363,
+        "p99_abs_epe_nm": 11.68652057647705
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 5.772747993469238,
+        "max_abs_epe_nm": 12.980306625366211,
+        "p99_abs_epe_nm": 10.18361759185791
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 2.198218584060669,
+        "max_abs_epe_nm": 14.196003913879395,
+        "p99_abs_epe_nm": 7.76563024520874
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 25.567853927612305,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 56.74025344848633,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      }
+    ],
+    "CHIP4-7": [
+      {
+        "dose": 0.88,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 2.0430238246917725,
+        "max_abs_epe_nm": 9.004079818725586,
+        "p99_abs_epe_nm": 7.325879096984863
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 2.7665958404541016,
+        "max_abs_epe_nm": 11.2701997756958,
+        "p99_abs_epe_nm": 8.453503608703613
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 9.876317024230957,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 18.710664749145508
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 58.8136100769043,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 60.0,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 1.890344262123108,
+        "max_abs_epe_nm": 7.392708778381348,
+        "p99_abs_epe_nm": 6.382617473602295
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 1.872781753540039,
+        "max_abs_epe_nm": 8.384369850158691,
+        "p99_abs_epe_nm": 6.47808313369751
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 6.99094820022583,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 13.681280136108398
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 58.283546447753906,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.8349494934082,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 2.6354002952575684,
+        "max_abs_epe_nm": 8.738924026489258,
+        "p99_abs_epe_nm": 7.805177688598633
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 1.7749786376953125,
+        "max_abs_epe_nm": 7.218253135681152,
+        "p99_abs_epe_nm": 6.059408664703369
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 4.5438103675842285,
+        "max_abs_epe_nm": 16.471933364868164,
+        "p99_abs_epe_nm": 10.332015991210938
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 56.8493537902832,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.78465270996094,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 3.7986791133880615,
+        "max_abs_epe_nm": 9.97457504272461,
+        "p99_abs_epe_nm": 9.16424560546875
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 2.7286829948425293,
+        "max_abs_epe_nm": 8.559595108032227,
+        "p99_abs_epe_nm": 7.454865455627441
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 2.6976206302642822,
+        "max_abs_epe_nm": 13.087422370910645,
+        "p99_abs_epe_nm": 7.777808666229248
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 55.32150650024414,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.60511779785156,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 4.978006362915039,
+        "max_abs_epe_nm": 11.115656852722168,
+        "p99_abs_epe_nm": 10.335785865783691
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 3.9383389949798584,
+        "max_abs_epe_nm": 9.794671058654785,
+        "p99_abs_epe_nm": 8.797324180603027
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 1.8420344591140747,
+        "max_abs_epe_nm": 10.216158866882324,
+        "p99_abs_epe_nm": 5.617234706878662
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 50.487327575683594,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.43739318847656,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 6.1037702560424805,
+        "max_abs_epe_nm": 12.220730781555176,
+        "p99_abs_epe_nm": 11.454602241516113
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 5.123946666717529,
+        "max_abs_epe_nm": 10.938233375549316,
+        "p99_abs_epe_nm": 10.11543083190918
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 1.8978890180587769,
+        "max_abs_epe_nm": 7.644992828369141,
+        "p99_abs_epe_nm": 5.956289291381836
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 37.4884033203125,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.31966781616211,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 7.167898654937744,
+        "max_abs_epe_nm": 13.43520450592041,
+        "p99_abs_epe_nm": 12.647966384887695
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 6.260824680328369,
+        "max_abs_epe_nm": 12.001372337341309,
+        "p99_abs_epe_nm": 11.372754096984863
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 2.679556131362915,
+        "max_abs_epe_nm": 8.02613639831543,
+        "p99_abs_epe_nm": 7.228896617889404
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 21.882465362548828,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 58.889034271240234,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      }
+    ],
+    "CHIP4-8": [
+      {
+        "dose": 0.88,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 1.8398714065551758,
+        "max_abs_epe_nm": 12.460844993591309,
+        "p99_abs_epe_nm": 7.486227989196777
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 1.7898670434951782,
+        "max_abs_epe_nm": 11.576057434082031,
+        "p99_abs_epe_nm": 7.986062526702881
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 9.818037033081055,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 57.18796920776367,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 60.000003814697266,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 2.8131215572357178,
+        "max_abs_epe_nm": 14.959359169006348,
+        "p99_abs_epe_nm": 7.761276721954346
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 1.7824379205703735,
+        "max_abs_epe_nm": 12.134138107299805,
+        "p99_abs_epe_nm": 6.966455459594727
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 5.765493869781494,
+        "max_abs_epe_nm": 19.551097869873047,
+        "p99_abs_epe_nm": 15.530381202697754
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 56.34939956665039,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 60.000003814697266,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 4.151646614074707,
+        "max_abs_epe_nm": 17.30129623413086,
+        "p99_abs_epe_nm": 9.245640754699707
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 2.9464128017425537,
+        "max_abs_epe_nm": 14.575721740722656,
+        "p99_abs_epe_nm": 7.82019567489624
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 3.3005175590515137,
+        "max_abs_epe_nm": 16.07649040222168,
+        "p99_abs_epe_nm": 10.896881103515625
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 55.153114318847656,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 60.000003814697266,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 5.52872896194458,
+        "max_abs_epe_nm": 19.51795196533203,
+        "p99_abs_epe_nm": 10.695793151855469
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 4.3647661209106445,
+        "max_abs_epe_nm": 16.865015029907227,
+        "p99_abs_epe_nm": 9.387001991271973
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 1.9626929759979248,
+        "max_abs_epe_nm": 13.107413291931152,
+        "p99_abs_epe_nm": 7.766932487487793
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 53.38301467895508,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.680015563964844,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 6.8308024406433105,
+        "max_abs_epe_nm": 21.65669059753418,
+        "p99_abs_epe_nm": 12.06751823425293
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 5.759854793548584,
+        "max_abs_epe_nm": 19.04093360900879,
+        "p99_abs_epe_nm": 10.812320709228516
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 2.0205700397491455,
+        "max_abs_epe_nm": 10.527234077453613,
+        "p99_abs_epe_nm": 7.848269462585449
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 47.226661682128906,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.57384490966797,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 8.03899097442627,
+        "max_abs_epe_nm": 23.73078727722168,
+        "p99_abs_epe_nm": 13.440120697021484
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 7.055710792541504,
+        "max_abs_epe_nm": 21.12992286682129,
+        "p99_abs_epe_nm": 12.122106552124023
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 3.155460834503174,
+        "max_abs_epe_nm": 12.335186004638672,
+        "p99_abs_epe_nm": 9.537033081054688
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 34.53534698486328,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 59.1782112121582,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 0.0,
+        "mean_abs_epe_nm": 9.159388542175293,
+        "max_abs_epe_nm": 25.782066345214844,
+        "p99_abs_epe_nm": 14.695903778076172
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 30.0,
+        "mean_abs_epe_nm": 8.255187034606934,
+        "max_abs_epe_nm": 23.175273895263672,
+        "p99_abs_epe_nm": 13.33120059967041
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 60.0,
+        "mean_abs_epe_nm": 4.598084449768066,
+        "max_abs_epe_nm": 14.041281700134277,
+        "p99_abs_epe_nm": 11.608192443847656
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 90.0,
+        "mean_abs_epe_nm": 25.18362808227539,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 120.0,
+        "mean_abs_epe_nm": 58.045841217041016,
+        "max_abs_epe_nm": 60.0,
+        "p99_abs_epe_nm": 60.0
+      }
+    ]
+  },
+  "per_target_max_abs_epe_nm": {
+    "CHIP4-1": 60.0,
+    "CHIP4-2": 60.0,
+    "CHIP4-3": 60.0,
+    "CHIP4-4": 60.0,
+    "CHIP4-5": 60.0,
+    "CHIP4-6": 60.0,
+    "CHIP4-7": 60.0,
+    "CHIP4-8": 60.0
+  },
+  "per_target_worst_mean_abs_epe_nm": {
+    "CHIP4-1": 60.0,
+    "CHIP4-2": 60.000003814697266,
+    "CHIP4-3": 60.0,
+    "CHIP4-4": 60.0,
+    "CHIP4-5": 59.834930419921875,
+    "CHIP4-6": 59.81132507324219,
+    "CHIP4-7": 60.0,
+    "CHIP4-8": 60.000003814697266
+  },
+  "common_window_mean": {
+    "n_conditions": 63,
+    "n_pass": 24,
+    "fraction_pass": 0.38095238095238093,
+    "conditions_pass": [
+      {
+        "dose": 0.88,
+        "defocus_nm": -30.0
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 0.0
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 30.0
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": -30.0
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 0.0
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 30.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": -60.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": -30.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 0.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 30.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 60.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": -60.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": -30.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 0.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 30.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 60.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": -60.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": -30.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 30.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 60.0
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": -60.0
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 60.0
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": -60.0
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 60.0
+      }
+    ],
+    "largest_rectangle": {
+      "n_conditions": 12,
+      "n_doses": 4,
+      "n_defocuses": 3,
+      "dose_range": [
+        0.88,
+        1.0
+      ],
+      "defocus_range_nm": [
+        -30.0,
+        30.0
+      ],
+      "z_sq_range_nm2": [
+        0.0,
+        900.0
+      ]
+    },
+    "dose_latitude": [
+      0.88,
+      1.0
+    ],
+    "defocus_latitude_nm": [
+      -60.0,
+      60.0
+    ],
+    "nominal": {
+      "dose": 1.0,
+      "defocus_nm": 0.0
+    }
+  },
+  "common_window_half_grid_mean": {
+    "n_conditions": 35,
+    "n_pass": 14,
+    "fraction_pass": 0.4,
+    "conditions_pass": [
+      {
+        "dose": 0.88,
+        "defocus_nm": 0.0
+      },
+      {
+        "dose": 0.88,
+        "defocus_nm": 30.0
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 0.0
+      },
+      {
+        "dose": 0.92,
+        "defocus_nm": 30.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 0.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 30.0
+      },
+      {
+        "dose": 0.96,
+        "defocus_nm": 60.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 0.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 30.0
+      },
+      {
+        "dose": 1.0,
+        "defocus_nm": 60.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 30.0
+      },
+      {
+        "dose": 1.04,
+        "defocus_nm": 60.0
+      },
+      {
+        "dose": 1.08,
+        "defocus_nm": 60.0
+      },
+      {
+        "dose": 1.12,
+        "defocus_nm": 60.0
+      }
+    ],
+    "largest_rectangle": {
+      "n_conditions": 8,
+      "n_doses": 4,
+      "n_defocuses": 2,
+      "dose_range": [
+        0.88,
+        1.0
+      ],
+      "defocus_range_nm": [
+        0.0,
+        30.0
+      ],
+      "z_sq_range_nm2": [
+        0.0,
+        900.0
+      ]
+    },
+    "dose_latitude": [
+      0.88,
+      1.0
+    ],
+    "defocus_latitude_nm": [
+      0.0,
+      60.0
+    ],
+    "nominal": {
+      "dose": 1.0,
+      "defocus_nm": 0.0
+    }
+  },
+  "common_window_p99": {
+    "n_conditions": 63,
+    "n_pass": 0,
+    "fraction_pass": 0.0,
+    "conditions_pass": [],
+    "largest_rectangle": null,
+    "dose_latitude": null,
+    "defocus_latitude_nm": null,
+    "nominal": {
+      "dose": 1.0,
+      "defocus_nm": 0.0
+    }
+  },
+  "common_window_half_grid_p99": {
+    "n_conditions": 35,
+    "n_pass": 0,
+    "fraction_pass": 0.0,
+    "conditions_pass": [],
+    "largest_rectangle": null,
+    "dose_latitude": null,
+    "defocus_latitude_nm": null,
+    "nominal": {
+      "dose": 1.0,
+      "defocus_nm": 0.0
+    }
+  },
+  "common_window_all_points": {
+    "n_conditions": 63,
+    "n_pass": 0,
+    "fraction_pass": 0.0,
+    "conditions_pass": [],
+    "largest_rectangle": null,
+    "dose_latitude": null,
+    "defocus_latitude_nm": null,
+    "nominal": {
+      "dose": 1.0,
+      "defocus_nm": 0.0
+    }
+  },
+  "common_window_half_grid_all_points": {
+    "n_conditions": 35,
+    "n_pass": 0,
+    "fraction_pass": 0.0,
+    "conditions_pass": [],
+    "largest_rectangle": null,
+    "dose_latitude": null,
+    "defocus_latitude_nm": null,
+    "nominal": {
+      "dose": 1.0,
+      "defocus_nm": 0.0
+    }
+  },
+  "defocuses_full_nm": [
+    -120.0,
+    -90.0,
+    -60.0,
+    -30.0,
+    0.0,
+    30.0,
+    60.0,
+    90.0,
+    120.0
+  ]
+}

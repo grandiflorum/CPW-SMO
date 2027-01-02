@@ -1,0 +1,59 @@
+{
+  "group": "CHIP-3",
+  "winner": {
+    "name": "CHIP3-1",
+    "path": "testdata/CHIP-3/CHIP3-1.png",
+    "cpw_init": 0,
+    "worst_mean_abs_epe_nm": 47.94208526611328
+  },
+  "ranking": [
+    {
+      "name": "CHIP3-1",
+      "path": "testdata/CHIP-3/CHIP3-1.png",
+      "cpw_init": 0,
+      "worst_mean_abs_epe_nm": 47.94208526611328
+    },
+    {
+      "name": "CHIP3-8",
+      "path": "testdata/CHIP-3/CHIP3-8.png",
+      "cpw_init": 0,
+      "worst_mean_abs_epe_nm": 47.6928825378418
+    },
+    {
+      "name": "CHIP3-4",
+      "path": "testdata/CHIP-3/CHIP3-4.png",
+      "cpw_init": 0,
+      "worst_mean_abs_epe_nm": 43.32862854003906
+    },
+    {
+      "name": "CHIP3-6",
+      "path": "testdata/CHIP-3/CHIP3-6.png",
+      "cpw_init": 0,
+      "worst_mean_abs_epe_nm": 41.01768493652344
+    },
+    {
+      "name": "CHIP3-5",
+      "path": "testdata/CHIP-3/CHIP3-5.png",
+      "cpw_init": 0,
+      "worst_mean_abs_epe_nm": 40.24781799316406
+    },
+    {
+      "name": "CHIP3-3",
+      "path": "testdata/CHIP-3/CHIP3-3.png",
+      "cpw_init": 0,
+      "worst_mean_abs_epe_nm": 40.045310974121094
+    },
+    {
+      "name": "CHIP3-2",
+      "path": "testdata/CHIP-3/CHIP3-2.png",
+      "cpw_init": 0,
+      "worst_mean_abs_epe_nm": 37.44359588623047
+    },
+    {
+      "name": "CHIP3-7",
+      "path": "testdata/CHIP-3/CHIP3-7.png",
+      "cpw_init": 1,
+      "worst_mean_abs_epe_nm": 37.77936935424805
+    }
+  ]
+}

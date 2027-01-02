@@ -1,0 +1,74 @@
+{
+  "method": "Neumann",
+  "defocuses_nm": [
+    0.0,
+    30.0,
+    60.0,
+    90.0,
+    120.0
+  ],
+  "n_conditions": 63,
+  "epe_metric_profile": {
+    "corner_exclude_nm": 20.0,
+    "corner_angle_deg": 60.0,
+    "target_line_width_nm": 0.5,
+    "subpixel": false
+  },
+  "groups": {
+    "ICCAD-M": {
+      "EPE_mean_norm": 3.225,
+      "EPE_std_norm": 1.375,
+      "EPE_mean_worst": 4.55,
+      "EPE_std_worst": 1.75,
+      "CPW": 27,
+      "CPW_total": 63,
+      "CPW_fraction": "27/63"
+    },
+    "ICCAD-L": {
+      "EPE_mean_norm": 3.525,
+      "EPE_std_norm": 1.6,
+      "EPE_mean_worst": 4.95,
+      "EPE_std_worst": 1.975,
+      "CPW": 25,
+      "CPW_total": 63,
+      "CPW_fraction": "25/63"
+    },
+    "CHIP-1": {
+      "EPE_mean_norm": 3.525,
+      "EPE_std_norm": 1.85,
+      "EPE_mean_worst": 5.325,
+      "EPE_std_worst": 2.2,
+      "CPW": 22,
+      "CPW_total": 63,
+      "CPW_fraction": "22/63"
+    },
+    "CHIP-2": {
+      "EPE_mean_norm": 3.5,
+      "EPE_std_norm": 1.8,
+      "EPE_mean_worst": 5.225,
+      "EPE_std_worst": 2.275,
+      "CPW": 22,
+      "CPW_total": 63,
+      "CPW_fraction": "22/63"
+    },
+    "CHIP-3": {
+      "EPE_mean_norm": 3.55,
+      "EPE_std_norm": 1.85,
+      "EPE_mean_worst": 5.2,
+      "EPE_std_worst": 2.275,
+      "CPW": 23,
+      "CPW_total": 63,
+      "CPW_fraction": "23/63"
+    },
+    "CHIP-4": {
+      "EPE_mean_norm": 3.45,
+      "EPE_std_norm": 1.825,
+      "EPE_mean_worst": 5.1,
+      "EPE_std_worst": 2.35,
+      "CPW": 24,
+      "CPW_total": 63,
+      "CPW_fraction": "24/63"
+    }
+  },
+  "mean_cpw": 23.833333333333332
+}

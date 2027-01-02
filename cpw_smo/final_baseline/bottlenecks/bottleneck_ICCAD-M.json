@@ -1,0 +1,71 @@
+{
+  "group": "ICCAD-M",
+  "winner": {
+    "name": "CAD-M-8",
+    "path": "testdata/ICCAD-M/CAD-M-8.png",
+    "cpw_init": 0,
+    "worst_mean_abs_epe_nm": 54.250511169433594
+  },
+  "ranking": [
+    {
+      "name": "CAD-M-8",
+      "path": "testdata/ICCAD-M/CAD-M-8.png",
+      "cpw_init": 0,
+      "worst_mean_abs_epe_nm": 54.250511169433594
+    },
+    {
+      "name": "CAD-M-10",
+      "path": "testdata/ICCAD-M/CAD-M-10.png",
+      "cpw_init": 0,
+      "worst_mean_abs_epe_nm": 47.80128479003906
+    },
+    {
+      "name": "CAD-M-6",
+      "path": "testdata/ICCAD-M/CAD-M-6.png",
+      "cpw_init": 0,
+      "worst_mean_abs_epe_nm": 47.21786117553711
+    },
+    {
+      "name": "CAD-M-4",
+      "path": "testdata/ICCAD-M/CAD-M-4.png",
+      "cpw_init": 4,
+      "worst_mean_abs_epe_nm": 60.000003814697266
+    },
+    {
+      "name": "CAD-M-9",
+      "path": "testdata/ICCAD-M/CAD-M-9.png",
+      "cpw_init": 5,
+      "worst_mean_abs_epe_nm": 32.96430587768555
+    },
+    {
+      "name": "CAD-M-3",
+      "path": "testdata/ICCAD-M/CAD-M-3.png",
+      "cpw_init": 7,
+      "worst_mean_abs_epe_nm": 47.54681396484375
+    },
+    {
+      "name": "CAD-M-2",
+      "path": "testdata/ICCAD-M/CAD-M-2.png",
+      "cpw_init": 9,
+      "worst_mean_abs_epe_nm": 43.03387451171875
+    },
+    {
+      "name": "CAD-M-7",
+      "path": "testdata/ICCAD-M/CAD-M-7.png",
+      "cpw_init": 10,
+      "worst_mean_abs_epe_nm": 53.25625228881836
+    },
+    {
+      "name": "CAD-M-5",
+      "path": "testdata/ICCAD-M/CAD-M-5.png",
+      "cpw_init": 10,
+      "worst_mean_abs_epe_nm": 35.01866149902344
+    },
+    {
+      "name": "CAD-M-1",
+      "path": "testdata/ICCAD-M/CAD-M-1.png",
+      "cpw_init": 13,
+      "worst_mean_abs_epe_nm": 42.50517272949219
+    }
+  ]
+}

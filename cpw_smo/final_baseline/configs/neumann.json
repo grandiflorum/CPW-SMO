@@ -1,0 +1,64 @@
+{
+  "method": "neumann",
+  "mask_config": {
+    "n_outer_iters": 1,
+    "lower_iterations": 100,
+    "init_source_steps": 500,
+    "lr_source": 0.01,
+    "neumann_terms": 5,
+    "adjoint_batch_size": 16,
+    "auto_tune_alpha": true,
+    "alpha_safety_factor": 1.5,
+    "power_iter_steps": 5,
+    "hvp_eps_nm": 0.05,
+    "cold_start_lower": false,
+    "lr_mask": 0.3,
+    "n_ctrl_pts": 120,
+    "w_tension": 1.0,
+    "w_bend": 1.0,
+    "redistribute_interval": 0,
+    "working_pixel_nm": 4.0,
+    "mse_weight": 2.0,
+    "w_epe_margin": 0.1,
+    "opt_defocuses_nm": [
+      0.0,
+      30.0,
+      60.0
+    ]
+  },
+  "source_config": {
+    "n_outer_iters": 5,
+    "lower_iterations": 10,
+    "init_source_steps": 500,
+    "lr_source": 0.1,
+    "neumann_terms": 2,
+    "adjoint_batch_size": 32,
+    "auto_tune_alpha": true,
+    "alpha_safety_factor": 1.5,
+    "power_iter_steps": 1,
+    "hvp_eps_nm": 0.05,
+    "cold_start_lower": false,
+    "lr_mask": 0.5,
+    "n_ctrl_pts": 120,
+    "w_tension": 1.0,
+    "w_bend": 1.0,
+    "redistribute_interval": 50,
+    "working_pixel_nm": 4.0,
+    "mse_weight": 0.5,
+    "w_epe_margin": 0.1,
+    "opt_defocuses_nm": [
+      0.0,
+      30.0,
+      60.0
+    ]
+  },
+  "calibration": {
+    "steps": 100,
+    "lr": 0.05,
+    "cpw_sub": 500,
+    "anchor_w": 0.001,
+    "curv_w": 0.1,
+    "max_turn_rad": 0.45,
+    "max_turn_deg": 30.0
+  }
+}

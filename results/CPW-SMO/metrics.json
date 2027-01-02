@@ -1,0 +1,69 @@
+{
+  "checkpoint": "CPW-SMO-d5.pt",
+  "defocuses_nm": [
+    0.0,
+    30.0,
+    60.0,
+    90.0,
+    120.0
+  ],
+  "thresholds": [
+    0.55,
+    0.8
+  ],
+  "n_conditions": 63,
+  "epe_metric_profile": {
+    "corner_exclude_nm": 20.0,
+    "corner_angle_deg": 60.0,
+    "target_line_width_nm": 0.5,
+    "subpixel": false,
+    "num_points": 40,
+    "pixel_size_nm": 1.0,
+    "max_search_px": 200
+  },
+  "groups": {
+    "ICCAD-M": {
+      "EPE_mean_norm": 1.35,
+      "EPE_mean_worst": 1.925,
+      "CPW": 43,
+      "CPW_total": 63,
+      "CPW_fraction": "43/63"
+    },
+    "ICCAD-L": {
+      "EPE_mean_norm": 1.35,
+      "EPE_mean_worst": 2.025,
+      "CPW": 41,
+      "CPW_total": 63,
+      "CPW_fraction": "41/63"
+    },
+    "CHIP-1": {
+      "EPE_mean_norm": 1.4,
+      "EPE_mean_worst": 2.375,
+      "CPW": 39,
+      "CPW_total": 63,
+      "CPW_fraction": "39/63"
+    },
+    "CHIP-2": {
+      "EPE_mean_norm": 1.575,
+      "EPE_mean_worst": 2.475,
+      "CPW": 37,
+      "CPW_total": 63,
+      "CPW_fraction": "37/63"
+    },
+    "CHIP-3": {
+      "EPE_mean_norm": 1.575,
+      "EPE_mean_worst": 2.225,
+      "CPW": 39,
+      "CPW_total": 63,
+      "CPW_fraction": "39/63"
+    },
+    "CHIP-4": {
+      "EPE_mean_norm": 1.475,
+      "EPE_mean_worst": 2.4,
+      "CPW": 39,
+      "CPW_total": 63,
+      "CPW_fraction": "39/63"
+    }
+  },
+  "mean_cpw": 39.666666666666664
+}
